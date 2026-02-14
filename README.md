@@ -2,11 +2,11 @@
 
 基于 HCompass 框架的聚合登录功能包，提供华为账号一键登录、微信登录、支付宝登录、QQ 登录及短信验证码登录能力。开箱即用，遵循框架 MVVM 多模块架构规范，可作为功能包开发的参考模板。
 
-![聚合登录功能包](docs/Cover.png)
+![聚合登录功能包](https://codelably.github.io/package-login/docs/Cover.png)
 
 ## 效果演示
 
-![登录流程演示](docs/SVID_20260214_001739_1.gif)
+![登录流程演示](https://codelably.github.io/package-login/docs/SVID_20260214_001739_1.gif)
 
 ## 功能特性
 
