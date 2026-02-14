@@ -1,0 +1,25 @@
+{
+  "name": "@package/login",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@core/base": "file:../../core/base",
+    "@core/layoutstate": "file:../../core/layoutstate",
+    "@core/designsystem": "file:../../core/designsystem",
+    "@core/components": "file:../../core/components",
+    "@core/ibestui": "file:../../core/ibestui",
+    "@core/di": "file:../../core/di",
+    "@core/navigation": "file:../../core/navigation",
+    "@shared/contracts": "file:../../shared/contracts",
+    "@shared/state": "file:../../shared/state",
+    "@core/module": "file:../../core/module",
+    "@core/util": "file:../../core/util",
+    "@alipay/afservicesdk": "file:./AFServiceSDK.har",
+    "@tencent/wechat_open_sdk": "1.0.16",
+    "@tencent/qq-open-sdk": "1.0.4",
+    "@zyl/wxcommonlibhar": "1.1.7"
+  }
+}

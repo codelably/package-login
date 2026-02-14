@@ -1,0 +1,100 @@
+{
+  "string": [
+    {
+      "name": "login_agreement_prefix",
+      "value": "登录即代表您已阅读并同意"
+    },
+    {
+      "name": "user_agreement",
+      "value": "《用户协议》"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "《隐私政策》"
+    },
+    {
+      "name": "and",
+      "value": "和"
+    },
+    {
+      "name": "other_login_methods",
+      "value": "其他登录方式"
+    },
+    {
+      "name": "wechat",
+      "value": "微信"
+    },
+    {
+      "name": "qq",
+      "value": "QQ"
+    },
+    {
+      "name": "alipay",
+      "value": "支付宝"
+    },
+    {
+      "name": "sms_login",
+      "value": "短信验证码登录"
+    },
+    {
+      "name": "one_click_login",
+      "value": "华为账号一键登录"
+    },
+    {
+      "name": "account_binding_number",
+      "value": "华为账号绑定号码"
+    },
+    {
+      "name": "phone_hint",
+      "value": "请输入手机号"
+    },
+    {
+      "name": "phone_code",
+      "value": "+86"
+    },
+    {
+      "name": "verification_code",
+      "value": "验证码"
+    },
+    {
+      "name": "get_verification_code",
+      "value": "获取验证码"
+    },
+    {
+      "name": "welcome_login",
+      "value": "你好，\n欢迎登录鸿蒙应用"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "sms_not_available",
+      "value": "短信不可用？"
+    },
+    {
+      "name": "use_third_party_login",
+      "value": "使用三方登录"
+    },
+    {
+      "name": "no_internet_connection",
+      "value": "无互联网连接。请检查您的网络设置。"
+    },
+    {
+      "name": "not_login_in",
+      "value": "您尚未使用华为账号登录。请重试。"
+    },
+    {
+      "name": "scope_not_supported",
+      "value": "作用域或权限不受支持。"
+    },
+    {
+      "name": "app_not_required_scopes_or_permissions",
+      "value": "该应用程序没有所需的范围或权限。"
+    },
+    {
+      "name": "service_error",
+      "value": "服务或网络错误。请稍后再试。"
+    }
+  ]
+}

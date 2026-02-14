@@ -1,0 +1,100 @@
+{
+  "string": [
+    {
+      "name": "login_agreement_prefix",
+      "value": "I agree to the"
+    },
+    {
+      "name": "user_agreement",
+      "value": "User Agreement"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "and",
+      "value": "and"
+    },
+    {
+      "name": "other_login_methods",
+      "value": "Other Login Methods"
+    },
+    {
+      "name": "wechat",
+      "value": "WeChat"
+    },
+    {
+      "name": "qq",
+      "value": "QQ"
+    },
+    {
+      "name": "alipay",
+      "value": "Alipay"
+    },
+    {
+      "name": "sms_login",
+      "value": "SMS Login"
+    },
+    {
+      "name": "one_click_login",
+      "value": "One Click Login"
+    },
+    {
+      "name": "account_binding_number",
+      "value": "Account Binding Number"
+    },
+    {
+      "name": "phone_hint",
+      "value": "Please enter phone number"
+    },
+    {
+      "name": "phone_code",
+      "value": "+86"
+    },
+    {
+      "name": "verification_code",
+      "value": "Verification code"
+    },
+    {
+      "name": "get_verification_code",
+      "value": "Get code"
+    },
+    {
+      "name": "welcome_login",
+      "value": "Hello,\nWelcome to Harmony App"
+    },
+    {
+      "name": "login",
+      "value": "Login"
+    },
+    {
+      "name": "sms_not_available",
+      "value": "SMS unavailable?"
+    },
+    {
+      "name": "use_third_party_login",
+      "value": "Use third-party login"
+    },
+    {
+      "name": "no_internet_connection",
+      "value": "No Internet connection. Check your network settings."
+    },
+    {
+      "name": "not_login_in",
+      "value": "You have not logged in with your Huawei ID. Please try again."
+    },
+    {
+      "name": "scope_not_supported",
+      "value": "The scopes or permissions are not supported."
+    },
+    {
+      "name": "app_not_required_scopes_or_permissions",
+      "value": "The app does not have the required scopes or permissions."
+    },
+    {
+      "name": "service_error",
+      "value": "Service or network error. Please try again later."
+    }
+  ]
+}
